@@ -65,3 +65,5 @@ La forma más simple es con **Netlify** o **GitHub Pages**:
 
 Cualquier cambio futuro: edita `config.js`, y vuelve a arrastrar la carpeta
 (o conecta un repositorio de GitHub para que se actualice automáticamente).
+
+<!-- test de conexión Vercel, se eliminará -->
